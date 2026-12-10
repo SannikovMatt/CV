@@ -9,7 +9,7 @@ Printable one-page CVs, using the original shared styling:
 | https://sannikovmatt.github.io/CV/ai/ | `src/ai/index.html` | Full-stack / AI applications |
 | https://sannikovmatt.github.io/CV/web3/ | `src/web3/index.html` | Web3 |
 
-The specialist pages remain unlisted. All four share experience, dates, languages and the complete skills inventory. The title, introduction and skill order vary. Styling lives in `src/assets/cv.css`.
+The specialist pages remain unlisted. All four share core experience, dates and languages. The AI and Web3 versions add one relevant Neovate bullet, and Web3 includes additional confirmed blockchain technologies. The title, introduction and skill order also vary. Styling lives in `src/assets/cv.css`.
 
 Run `npm run build` to generate `dist/`. Publish its files over the existing `gh-pages` tree, preserving `.nojekyll`, legacy routes and unrelated assets. A source push to `main` alone does not publish the site.
 
